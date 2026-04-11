@@ -43,6 +43,9 @@
   background-color: var(--clr-bg);
   padding-bottom: 30px !important;
   padding-top: 30px !important;
+  background: var(--glass-bg);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
 }
 
 .home-content {

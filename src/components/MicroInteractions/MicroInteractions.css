@@ -1,0 +1,147 @@
+/* Ripple effect for buttons */
+.ripple-effect {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  transform: scale(0);
+  animation: ripple 0.6s linear;
+  pointer-events: none;
+}
+
+@keyframes ripple {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* Magnetic effect for interactive elements */
+button, .btn-primary, .tech-icons, .project-card-view, a {
+  transition: transform 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Enhanced hover effects */
+.tech-icons:hover {
+  transform: scale(1.2) rotate(5deg) !important;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1) !important;
+  filter: brightness(1.1);
+}
+
+.project-card-view:hover {
+  transform: translateY(-10px) scale(1.02) !important;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15) !important;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 10px 25px rgba(3, 103, 122, 0.3) !important;
+}
+
+/* Interaction notification */
+.interaction-notification {
+  position: fixed;
+  bottom: 120px;
+  left: 20px;
+  z-index: 1000;
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: 25px;
+  padding: 10px 15px;
+  box-shadow: var(--glass-shadow);
+  font-size: 12px;
+  color: var(--clr-primary);
+  font-weight: 500;
+  pointer-events: none;
+}
+
+.success-animation {
+  position: fixed;
+  bottom: 160px;
+  left: 20px;
+  z-index: 1000;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  pointer-events: none;
+}
+
+/* Pulse animation for important elements */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(3, 103, 122, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(3, 103, 122, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(3, 103, 122, 0);
+  }
+}
+
+.pulse-element {
+  animation: pulse 2s infinite;
+}
+
+/* Glow effect on focus */
+button:focus, .btn-primary:focus, input:focus, textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(3, 103, 122, 0.3) !important;
+}
+
+/* Loading state animations */
+.loading {
+  position: relative;
+  overflow: hidden;
+}
+
+.loading::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .interaction-notification {
+    bottom: 100px;
+    left: 15px;
+    font-size: 11px;
+    padding: 8px 12px;
+  }
+
+  .success-animation {
+    bottom: 130px;
+    left: 15px;
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .interaction-notification,
+  .success-animation {
+    display: none;
+  }
+}

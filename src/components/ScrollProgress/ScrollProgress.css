@@ -1,0 +1,79 @@
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--clr-primary), var(--clr-primary), #ffffff);
+  transform-origin: 0%;
+  z-index: 9999;
+  border-radius: 0 0 4px 4px;
+  box-shadow: 0 2px 10px rgba(3, 103, 122, 0.3);
+}
+
+.scroll-indicator {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9998;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-border);
+  border-radius: 25px;
+  padding: 8px 12px;
+  box-shadow: var(--glass-shadow);
+  font-family: 'Roboto', sans-serif;
+}
+
+.progress-text {
+  color: var(--clr-primary);
+  font-size: 12px;
+  font-weight: 600;
+  min-width: 35px;
+  text-align: center;
+}
+
+.progress-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  border: 1px solid var(--glass-border);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .scroll-indicator {
+    top: 15px;
+    right: 15px;
+    padding: 6px 10px;
+  }
+
+  .progress-text {
+    font-size: 11px;
+    min-width: 30px;
+  }
+
+  .progress-circle {
+    width: 20px;
+    height: 20px;
+  }
+
+  .progress-circle svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .scroll-indicator {
+    display: none;
+  }
+}

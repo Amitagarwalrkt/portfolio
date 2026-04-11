@@ -1,0 +1,27 @@
+.particle-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+#tsparticles {
+  width: 100%;
+  height: 100%;
+}
+
+/* Reduce particle density on mobile for better performance */
+@media (max-width: 768px) {
+  .particle-background {
+    opacity: 0.6;
+  }
+}
+
+@media (max-width: 480px) {
+  .particle-background {
+    opacity: 0.4;
+  }
+}

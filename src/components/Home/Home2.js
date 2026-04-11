@@ -28,7 +28,7 @@ function Home2() {
               </i>{" "}
               who loves solving problems and building Websites.
               <br />
-              <br />Currently I am pursuing BCA at Graphic Era Hill University{" "}
+              <br />MCA & BCA Graduate from Graphic Era Hill University{" "}
               <i className="primary-header"></i>. I love to explore
               new things.
               <br />

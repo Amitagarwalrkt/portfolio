@@ -1,0 +1,70 @@
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 32px;
+  height: 32px;
+  background: var(--clr-primary);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  mix-blend-mode: difference;
+  box-shadow: 0 0 20px rgba(3, 103, 122, 0.5);
+}
+
+.cursor-trail {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  background: var(--clr-primary);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9998;
+  opacity: 0.6;
+}
+
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 50px;
+  height: 50px;
+  border: 2px solid var(--clr-primary);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9997;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* Hide default cursor on interactive elements */
+button, a, .tech-icons, .project-card-view, .chatbot-toggle, .navbar-toggler {
+  cursor: none !important;
+}
+
+/* Show default cursor on text inputs and text areas */
+input, textarea, [contenteditable] {
+  cursor: text !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .custom-cursor {
+    display: none;
+  }
+
+  .cursor-trail {
+    display: none;
+  }
+
+  .cursor-ring {
+    display: none;
+  }
+
+  /* Restore default cursor on mobile */
+  button, a, .tech-icons, .project-card-view, .chatbot-toggle, .navbar-toggler {
+    cursor: pointer !important;
+  }
+}

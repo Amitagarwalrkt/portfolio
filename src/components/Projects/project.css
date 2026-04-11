@@ -2,7 +2,9 @@
   position: relative !important;
   padding-top: 150px !important;
   padding-bottom: 30px !important;
-  background-color: var(--clr-bg) !important;
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(5px) !important;
+  -webkit-backdrop-filter: blur(5px) !important;
 }
 
 .project-card {
@@ -15,11 +17,15 @@
 }
 
 .project-card-view {
-  background: transparent !important;
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid var(--glass-border) !important;
   color: var(--clr-txt) !important;
-  box-shadow: var(--shadow) !important;
+  box-shadow: var(--glass-shadow) !important;
   transition: all 0.5s ease 0s !important;
   height: 100% !important;
+  border-radius: 12px !important;
 }
 .project-card-view:hover {
   transform: scale(1.05) !important;
@@ -71,13 +77,21 @@
 
 .btn-primary {
   color: var(--clr-txt) !important;
-  background: transparent !important;
-  border-color: var(--clr-primary) !important;
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: var(--glass-shadow) !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease !important;
 }
 
 .btn-primary:hover {
   color: var(--clr-bg) !important;
   background-color: var(--clr-primary) !important;
+  border-color: var(--clr-primary) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
 }
 .btn:focus {
   outline: none !important;

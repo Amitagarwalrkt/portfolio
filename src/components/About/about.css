@@ -2,7 +2,9 @@
   position: relative !important;
   padding-top: 150px !important;
   padding-bottom: 30px !important;
-  background-color: var(--clr-bg) !important;
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(5px) !important;
+  -webkit-backdrop-filter: blur(5px) !important;
 
 }
 
@@ -14,28 +16,38 @@
   color: var(--clr-primary);
   vertical-align: middle !important;
   text-align: center !important;
-  background: transparent !important;
-  box-shadow: var(--shadow) !important;
-  border-radius: 5px !important;
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid var(--glass-border) !important;
+  box-shadow: var(--glass-shadow) !important;
+  border-radius: 12px !important;
   display: table !important;
   overflow: hidden !important;
   transition: all 0.4s ease 0s !important;
 }
 .quote-card-view {
-  background: transparent !important;
-  border: none !important;
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid var(--glass-border) !important;
   color: var(--clr-txt) !important;
-  box-shadow: var(--shadow);
+  box-shadow: var(--glass-shadow) !important;
+  border-radius: 12px !important;
 }
+
 .gitContainer {
   padding: 15px;
-  background: transparent !important;
-  box-shadow: var(--shadow);
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+  border: 1px solid var(--glass-border) !important;
   font-size: 30px !important;
   color: var(--clr-txt);
-  border-radius: 5px;
+  border-radius: 12px;
   display: flex;
   justify-content: center;
+  box-shadow: var(--glass-shadow) !important;
 }
 @media (max-width: 767px) {
   .tech-icons {
