@@ -6,8 +6,8 @@ import ProjectCard from "./ProjectCards";
 
 import PrivateChat from "../../Assets/Projects/PrivateChat.png";
 import Portfolio from "../../Assets/Projects/Portfolio.png";
-import Ecart from "../../Assets/Projects/ecart.png";
-import ExpenseTracker from "../../Assets/Projects/ExpenseTracker.png";
+import studentResultTracker from "../../Assets/Projects/studentResultTracker.png";
+import ResumeMaker from "../../Assets/Projects/ResumeMaker.png";
 
 import "./project.css";
 
@@ -73,11 +73,11 @@ function Projects() {
             <Col md={6} lg={4} className="project-card">
               <motion.div variants={cardVariants}>
                 <ProjectCard
-                  imgPath={Ecart}
-                  title="E Cart"
-                  description="This is a fully functional eCommerce website that uses React.js + MUI and CSS in the front end and NodeJs and express js in backend and MongoDb as Database."
-                  ghLink="https://github.com/rahuljha4171/E-cart"
-                  demoLink="https://ecart.onrender.com/"
+                  imgPath={studentResultTracker}
+                  title="Student Result Tracker"
+                  description="This is a CLI based Student ERP clone website that uses React.js and CSS in the front end and NodeJs and express js in backend and mySQL as Database."
+                  ghLink="https://github.com/Amitagarwalrkt/StudentResultTracker"
+                  demoLink="https://studentresulttracker.netlify.app/"
                 />
               </motion.div>
             </Col>
@@ -109,11 +109,11 @@ function Projects() {
             <Col md={6} lg={4} className="project-card">
               <motion.div variants={cardVariants}>
                 <ProjectCard
-                  imgPath={ExpenseTracker}
-                  title="Expense Tracker"
-                  description="An online expense tracker using React, Node, Express, and MongoDB as the database. It allows you to keep track of your expenses, investments, and savings. All past transactions are listed, and you can also delete them. "
-                  ghLink="https://github.com/rahuljha4171/Expense-Tracker"
-                  demoLink="https://expense-tracker.rahuljha4171.vercel.app/"
+                  imgPath={ResumeMaker}
+                  title="Resume Maker"
+                  description="A simple resume making application built with React and Bootstrap. It allows users to create professional resumes with ease."
+                  ghLink="https://github.com/Amitagarwalrkt/Resume-Maker"
+                  demoLink="https://resumemaker.netlify.app/"
                 />
               </motion.div>
             </Col>
