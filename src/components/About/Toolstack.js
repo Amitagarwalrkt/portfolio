@@ -35,17 +35,6 @@ function Toolstack() {
     }
   };
 
- const hoverVariants = {
-  hover: {
-    scale: 1.2,
-    rotate: 5,
-    transition: {
-      type: "spring",
-      stiffness: 400,
-      damping: 10
-    }
-  }
-};
 
   return (
     <motion.div
