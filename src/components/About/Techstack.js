@@ -39,10 +39,7 @@ function Techstack() {
         stiffness: 300,
         damping: 20
       }
-    }
-  };
-
-  const hoverVariants = {
+    },
     hover: {
       scale: 1.2,
       rotate: 5,
